@@ -11,7 +11,7 @@ no-entrypoint = []
 [dependencies]
 solana-program = "1.15.2"
 spl-token = { version = "3.5.0", features = ["no-entrypoint"] }
-borsh = "0.9.3"
+borsh = "0.10.4"
 mpl-token-metadata = {version = "1.11.0", features = [ "no-entrypoint" ] }
 thiserror = "1.0"
 shank = { version = "~0.0.2" }
